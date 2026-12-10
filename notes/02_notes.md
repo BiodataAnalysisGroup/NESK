@@ -120,14 +120,15 @@ Random Forest για πρόβλεψη νέων ARGs **χωρίς** ομοιότ�
  
 Τρέχουμε εργαλεία απομακρυσμένης ανίχνευσης στις πρωτεΐνες των MAGs τροφίμων του cFMD. Διαλέγουμε **δύο ή τρία** από τον πίνακα και τα τρέχουμε στις **ίδιες** πρωτεΐνες — αυτές που δεν κατάφερε να ονομάσει το CARD.
  
+
 | Εργαλείο | Τι κάνει | Είσοδος | Δημοσίευση | Κώδικας |
 | --- | --- | --- | --- | --- |
-| **DeepARG** (2018) | Deep learning με πίνακα ανομοιότητας αντί best-hit. Δεν απαιτεί αυστηρά κατώφλια, άρα πιάνει ευρύτερη ποικιλία. Δύο μοντέλα: SS για reads, LS για πλήρη γονίδια | fasta, πρωτεΐνες ή νουκλεοτίδια | Microbiome 2018, 6:23 · `10.1186/s40168-018-0401-z` | `github.com/gaarangoa/deeparg` (pip) |
-| **fARGene** (2019) | Βελτιστοποιημένα gene models. Εντοπίζει αχαρακτήριστα ARGs ακόμα κι όταν η ομοιότητα με γνωστά είναι χαμηλή. Δουλεύει απευθείας στα μεταγονιδιωματικά θραύσματα, χωρίς ανάγκη για καλό assembly | reads ή γονίδια | Microbiome 2019, 7:52 · `10.1186/s40168-019-0670-1` | GitHub: https://github.com/fannyhb/fargene |
-| **PLM-ARG** (2023) | ESM-1b embeddings συν XGBoost. Ταυτόχρονη αναγνώριση και κατηγοριοποίηση. Πάνω από 28.000 ARGs, 29 κατηγορίες, MCC 0,838 σε ανεξάρτητο σύνολο | `proteins.faa` απευθείας | Bioinformatics 2023, 39(11) btad690 · `10.1093/bioinformatics/btad690` | GitHub: https://github.com/Junwu302/PLM-ARG · server `unimd.org/PLM-ARG` |
-| **ARGNet** (2024) | Autoencoder χωρίς επίβλεψη για ανίχνευση συν CNN για ταξινόμηση, χωρίς εξάρτηση από ευθυγράμμιση | aa και nt, από μερικές 30-50 aa έως πλήρεις | Microbiome 2024, 12:84 · `10.1186/s40168-024-01805-0` | GitHub: https://github.com/id-bioinfo/ARGNet · server `ARGNet.hku.hk` · υπάρχει conda για CPU και Colab |
-| **DRAMMA** (2025) | Random Forest με πολλαπλά χαρακτηριστικά. Πρόβλεψη ARGs χωρίς ομοιότητα προς γνωστά | Αβέβαιο, μάλλον θέλει και γενετικό περιβάλλον | Microbiome 2025, 13:67 · `10.1186/s40168-025-02055-4` | `github.com/burstein-lab/dramma` |
-| **GeoARG** (2026) | Geometry-enhanced protein language model. ESM-2 student αποσταγμένο από δάσκαλο που είδε δομές. Στην εκτέλεση τρέχει μόνο το μοντέλο αλληλουχίας | Πρωτεΐνες (νουκλεοτίδια σε 6 πλαίσια) | NAR 2026, 54:gkag1257 · `10.1093/nar/gkag1257` · bioRxiv `10.64898/2026.04.05.716581` | Δημόσιος web server |
+| **DeepARG** (2018) | Deep learning με πίνακα ανομοιότητας αντί best-hit. Δεν απαιτεί αυστηρά κατώφλια, άρα πιάνει ευρύτερη ποικιλία. Δύο μοντέλα: SS για reads, LS για πλήρη γονίδια | fasta, πρωτεΐνες ή νουκλεοτίδια | [Microbiome 2018, 6:23](https://doi.org/10.1186/s40168-018-0401-z) | [github.com/gaarangoa/deeparg](https://github.com/gaarangoa/deeparg) · pip |
+| **fARGene** (2019) | Βελτιστοποιημένα gene models. Εντοπίζει αχαρακτήριστα ARGs ακόμα κι όταν η ομοιότητα με γνωστά είναι χαμηλή. Δουλεύει απευθείας στα μεταγονιδιωματικά θραύσματα, χωρίς ανάγκη για καλό assembly | reads ή γονίδια | [Microbiome 2019, 7:52](https://doi.org/10.1186/s40168-019-0670-1) | [github.com/fannyhb/fargene](https://github.com/fannyhb/fargene) |
+| **PLM-ARG** (2023) | ESM-1b embeddings συν XGBoost. Ταυτόχρονη αναγνώριση και κατηγοριοποίηση. Πάνω από 28.000 ARGs, 29 κατηγορίες, MCC 0,838 σε ανεξάρτητο σύνολο | `proteins.faa` απευθείας | [Bioinformatics 2023, 39(11) btad690](https://doi.org/10.1093/bioinformatics/btad690) | [github.com/Junwu302/PLM-ARG](https://github.com/Junwu302/PLM-ARG) · [web server](http://www.unimd.org/PLM-ARG) |
+| **ARGNet** (2024) | Autoencoder χωρίς επίβλεψη για ανίχνευση συν CNN για ταξινόμηση, χωρίς εξάρτηση από ευθυγράμμιση | aa και nt, από μερικές 30-50 aa έως πλήρεις | [Microbiome 2024, 12:84](https://doi.org/10.1186/s40168-024-01805-0) | [github.com/id-bioinfo/ARGNet](https://github.com/id-bioinfo/ARGNet) · [web server](https://ARGNet.hku.hk) · conda για CPU και Colab |
+| **DRAMMA** (2025) | Random Forest με πολλαπλά χαρακτηριστικά. Πρόβλεψη ARGs χωρίς ομοιότητα προς γνωστά | Αβέβαιο, μάλλον θέλει και γενετικό περιβάλλον | [Microbiome 2025, 13:67](https://doi.org/10.1186/s40168-025-02055-4) | [github.com/burstein-lab/dramma](https://github.com/burstein-lab/dramma) |
+| **GeoARG** (2026) | Geometry-enhanced protein language model. ESM-2 student αποσταγμένο από δάσκαλο που είδε δομές. Στην εκτέλεση τρέχει μόνο το μοντέλο αλληλουχίας | Πρωτεΐνες (νουκλεοτίδια σε 6 πλαίσια) | [NAR 2026, 54:gkag1257](https://doi.org/10.1093/nar/gkag1257) · [bioRxiv](https://doi.org/10.64898/2026.04.05.716581) | Δημόσιος web server — URL στο paper |
  
  **Πιθανή επιλογή**
  
@@ -264,18 +265,20 @@ Random Forest για πρόβλεψη νέων ARGs **χωρίς** ομοιότ�
 
 ---
 
-## Πηγές
 
+## Πηγές
+ 
 | Εργασία | Ρόλος για εμάς |
 | --- | --- |
-| **ARG-PASS**, Microbiome 2026 | Διαβάζεται **πρώτη**. Η πιο κοντινή δουλειά, με πειραματική επιβεβαίωση |
-| **GeoARG**, bioRxiv 2026 / NAR 2026 | Το κύριο εργαλείο. Και η τεκμηρίωση ότι η δομή μπαίνει μόνο στην εκπαίδευση |
-| **DRAMMA**, Microbiome 2025 | Δεύτερο εργαλείο για τη σύγκριση |
-| Global landscape of ARGs in gut MAGs, 2025 | Το ίδιο σε MAGs, αλλά έντερο |
-| Ruppé et al., Nat Microbiol 2019 | Το αρχικό δομικό precedent. Και το μετριαστικό συμπέρασμα για τα παθογόνα |
-| Brandt et al., Sci Rep 2017 | Το κίνητρο: δεξαμενή αχαρακτήριστων β-λακταμασών που η ομολογία δεν κρίνει |
-| Carlino et al., Cell 2024 (cFMD) | Τα δεδομένα, και η τεκμηριωμένη διαδρομή τροφίμου προς έντερο |
-| Nature Microbiology 2025, food resistome | Γιατί δεν κάνουμε το κομμάτι κινητικότητας |
-| Discovery of novel ARGs in food and fertiliser, bioRxiv 2026 | Νέα ARGs σε τρόφιμα, αλλά με πείραμα |
-| Fermented-food metagenomics 2020 | Γιατί στοχεύουμε β-λακταμάσες στα γαλακτοκομικά |
-| Metagenomic assemblies break around ARGs, 2024 | Γιατί χρειάζεται φίλτρο πληρότητας |
+| [**ARG-PASS**, Microbiome 2026](https://doi.org/10.1186/s40168-026-02487-6) | Διαβάζεται **πρώτη**. Η πιο κοντινή δουλειά, με πειραματική επιβεβαίωση |
+| [**GeoARG**, NAR 2026](https://doi.org/10.1093/nar/gkag1257) · [bioRxiv](https://doi.org/10.64898/2026.04.05.716581) | Το κύριο εργαλείο. Και η τεκμηρίωση ότι η δομή μπαίνει μόνο στην εκπαίδευση |
+| [**DRAMMA**, Microbiome 2025](https://doi.org/10.1186/s40168-025-02055-4) | Δεύτερο εργαλείο για τη σύγκριση |
+| [Global landscape of ARGs in gut MAGs, 2025](https://doi.org/10.1186/s12866-025-04586-0) | Το ίδιο σε MAGs, αλλά έντερο |
+| [Ruppé et al., Nat Microbiol 2019](https://www.nature.com/articles/s41564-018-0292-6) | Το αρχικό δομικό precedent. Και το μετριαστικό συμπέρασμα για τα παθογόνα |
+| [Brandt et al., Sci Rep 2017](https://www.nature.com/articles/srep43232) | Το κίνητρο: δεξαμενή αχαρακτήριστων β-λακταμασών που η ομολογία δεν κρίνει |
+| [Carlino et al., Cell 2024 (cFMD)](https://pubmed.ncbi.nlm.nih.gov/39214080/) · [repo](https://github.com/SegataLab/cFMD) | Τα δεδομένα, και η τεκμηριωμένη διαδρομή τροφίμου προς έντερο |
+| [Nature Microbiology 2025, food resistome](https://www.nature.com/articles/s41564-025-02059-8) | Γιατί δεν κάνουμε το κομμάτι κινητικότητας |
+| [Discovery of novel ARGs in food and fertiliser, bioRxiv 2026](https://www.biorxiv.org/content/10.64898/2026.03.15.711940v1) | Νέα ARGs σε τρόφιμα, αλλά με πείραμα |
+| [Fermented-food metagenomics 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7657593/) | Γιατί στοχεύουμε β-λακταμάσες στα γαλακτοκομικά |
+| Metagenomic assemblies break around ARGs, BMC Genomics 2024;25:959 | Γιατί χρειάζεται φίλτρο πληρότητας |
+ 
