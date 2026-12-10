@@ -27,7 +27,7 @@
 
 ## Μέρος Α — Τι έχει γίνει στο gut microbiome
 
-### Ruppé et al., Nature Microbiology 2019 — το αρχικό precedent
+### [Ruppé et al., Nature Microbiology 2019](https://www.nature.com/articles/s41564-018-0292-6) — το αρχικό precedent
 
 Μέθοδος **pairwise comparative modelling (PCM)**: μοντελοποιούν υποψήφιες πρωτεΐνες πάνω σε γνωστές δομές προσδιοριστών αντοχής, στοχεύοντας απομακρυσμένα ομόλογα που η αλληλουχία χάνει.
 
@@ -38,7 +38,7 @@
 
 Τεχνολογία του 2018 — comparative modelling, πριν το AlphaFold.
 
-### ARG-PASS, Microbiome 2026 — η σύγχρονη εκδοχή με πείραμα
+### [ARG-PASS, Microbiome 2026](https://doi.org/10.1186/s40168-026-02487-6) — η σύγχρονη εκδοχή με πείραμα
 
 **One-class SVM** στις κατανομές πρωτοταγούς και τριτοταγούς δομής των δομικά διατηρημένων περιοχών ανά κλάση ARG.
 
@@ -50,7 +50,7 @@
 
 Η πιο κοντινή δουλειά στη δική μας. **Διαβάζεται πρώτη.** Προσοχή: η μέθοδός τους είναι εκπαιδευμένος ταξινομητής, όχι κανόνες.
 
-### Global landscape of ARGs in human gut MAGs, 2025
+### [Global landscape of ARGs in human gut MAGs, 2025](https://doi.org/10.1186/s12866-025-04586-0)
 
 Βαθιά μάθηση συν δομικοί υπολογισμοί σε **MAGs** ανθρώπινου εντέρου.
 
@@ -60,9 +60,9 @@
 
 Το πιο κοντινό μεθοδολογικά σε εμάς (MAGs, όχι reads), αλλά έντερο.
 
-### GeoARG, bioRxiv 2026 / Nucleic Acids Research 2026 — το καλύτερο εργαλείο
-
-Geometry-enhanced protein language modeling. Το σκεπτικό τους είναι το δικό μας.
+### [GeoARG, NAR 2026](https://doi.org/10.1093/nar/gkag1257) — το καλύτερο εργαλείο
+ 
+Geometry-enhanced protein language modeling. Το σκεπτικό τους είναι το δικό μας. Preprint: [bioRxiv 2026](https://doi.org/10.64898/2026.04.05.716581).
 
 **Δεδομένα εκπαίδευσης:** GeoARG-DB με **40.624** μη πλεοναζουσες πρωτεΐνες ARG από **επτά** πηγές: ARGNet-DB, HMD-ARG-DB, DeepARG-DB, ResFinder, AMRFinder, MEGARes, CARD. Αρνητικά από UniProt και από ORFs 1.000 γονιδιωμάτων NCBI.
 
@@ -78,24 +78,24 @@ Geometry-enhanced protein language modeling. Το σκεπτικό τους εί
 
 **Κρίσιμη συνέπεια:** το GeoARG δεν βλέπει ποτέ τη δομή των υποψηφίων του. Η δομική γνώση έχει αποσταχθεί σε μοντέλο αλληλουχίας. Βγάζει 1.485 υποψηφίους και δεν κοιτάζει κανέναν.
 
-### DRAMMA, Microbiome 2025
+### [DRAMMA, Microbiome 2025](https://doi.org/10.1186/s40168-025-02055-4)
 
 Random Forest για πρόβλεψη νέων ARGs **χωρίς** ομοιότητα προς γνωστά ARGs ή οποιοδήποτε χαρακτηρισμένο γονίδιο. **AlphaFold3** για τη δομή των υποψηφίων. Εκπαιδεύτηκε σε μεταγονιδιωματικά δεδομένα παγκόσμιας κλίμακας.
 
-Κώδικας: `burstein-lab/dramma`
-
+Κώδικας: [github.com/burstein-lab/dramma](https://github.com/burstein-lab/dramma)
+ 
 **Ανεπιβεβαίωτο:** δεν επαληθεύτηκε αν περιλαμβάνονται δείγματα τροφίμων. Θέλει έλεγχο στα συμπληρωματικά.
 
 ---
 
 ## Μέρος Β — Τι έχει γίνει στα τρόφιμα, και με τι μέθοδο
-
+ 
 | Εργασία | Μέθοδος | Τι έδειξε |
 | --- | --- | --- |
-| Nature Microbiology 2025, food resistome | **Ομολογία**, 1.780 δείγματα, 113 εγκαταστάσεις | Το resistome τροφίμων και η σύνδεσή του με κινητά στοιχεία |
-| Fermented-food metagenomics 2020 | **Ομολογία** (MEGARes) | Τα γονίδια β-λακταμών είναι η **δεύτερη πιο συχνή κλάση στα γαλακτοκομικά** (718 CPM) |
-| Discovery of novel ARGs in food and fertiliser, bioRxiv 2026 | **Λειτουργικός έλεγχος** στο εργαστήριο | Νέα γονίδια βλεομυκίνης (iblA, iblB, iblC) και γονίδιο στρες για γενταμικίνη/τομπραμυκίνη. Δείγματα: σαλάτες, έντερο γαρίδας, κοπριά |
-
+| [Nature Microbiology 2025, food resistome](https://www.nature.com/articles/s41564-025-02059-8) | **Ομολογία**, 1.780 δείγματα, 113 εγκαταστάσεις | Το resistome τροφίμων και η σύνδεσή του με κινητά στοιχεία |
+| [Fermented-food metagenomics 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7657593/) | **Ομολογία** (MEGARes) | Τα γονίδια β-λακταμών είναι η **δεύτερη πιο συχνή κλάση στα γαλακτοκομικά** (718 CPM) |
+| [Discovery of novel ARGs in food and fertiliser, bioRxiv 2026](https://www.biorxiv.org/content/10.64898/2026.03.15.711940v1) | **Λειτουργικός έλεγχος** στο εργαστήριο | Νέα γονίδια βλεομυκίνης (iblA, iblB, iblC) και γονίδιο στρες για γενταμικίνη/τομπραμυκίνη. Δείγματα: σαλάτες, έντερο γαρίδας, κοπριά |
+ 
 **Μοτίβο:** στα τρόφιμα η ανίχνευση γίνεται είτε με ομολογία είτε με πείραμα. Υπολογιστική ανίχνευση απομακρυσμένων ARGs δεν βρέθηκε.
 
 ---
